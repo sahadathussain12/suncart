@@ -5,6 +5,7 @@ import animation  from "../../public/summer.json"
 
 
 import { FaFire, FaArrowRight } from "react-icons/fa";
+import Link from "next/link";
 
 const SummerSaleBanner = () => {
   return (
@@ -35,14 +36,14 @@ const SummerSaleBanner = () => {
             </p>
 
             <div className="flex flex-wrap gap-4 mt-8">
-              <button className="bg-red-500 hover:bg-red-600 transition text-white px-8 py-4 rounded-xl font-semibold flex items-center gap-2 shadow-lg">
+              <Link href="/products" className="bg-red-500 hover:bg-red-600 transition text-white px-8 py-4 rounded-xl font-semibold flex items-center gap-2 shadow-lg">
                 Shop Now
                 <FaArrowRight />
-              </button>
+              </Link>
 
-              <button className="border-2 border-red-500 text-red-500 hover:bg-red-500 hover:text-white transition px-8 py-4 rounded-xl font-semibold">
+              <Link href="/products" className="border-2 border-red-500 text-red-500 hover:bg-red-500 hover:text-white transition px-8 py-4 rounded-xl font-semibold">
                 Explore More
-              </button>
+              </Link>
             </div>
           </div>
 

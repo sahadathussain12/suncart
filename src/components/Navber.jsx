@@ -91,7 +91,7 @@ const Navbar = () => {
                   </span>
 
                   <Image
-                    src={user.image || "/user.png"}
+                    src={user.image || "/suncart.png"}
                     alt={user.name}
                     width={42}
                     height={42}
@@ -180,7 +180,7 @@ const Navbar = () => {
                         className="flex items-center gap-3"
                       >
                         <Image
-                          src={user.image || "/user.png"}
+                          src={user.image || "/suncart.png"}
                           alt={user.name}
                           width={42}
                           height={42}

@@ -1,8 +1,6 @@
 import Link from "next/link";
 import {
-  FaFacebookF,
   FaGithub,
-  FaInstagram,
   FaLinkedinIn,
 } from "react-icons/fa";
 
@@ -63,7 +61,7 @@ const Footer = () => {
 
           <ul className="space-y-3 text-sm">
             <li>📍 Rangpur, Bangladesh</li>
-            <li>📧sahadathussain872856@gmail.com</li>
+            <li>📧 sahadathussain872856@gmail.com</li>
             <li>📞 +880 1328654064</li>
           </ul>
         </div>
@@ -75,29 +73,22 @@ const Footer = () => {
           </h3>
 
           <div className="flex gap-4 text-xl">
-            <a
-              href="#"
-              className="bg-white/10 p-3 rounded-full hover:bg-yellow-400 hover:text-black duration-300"
-            >
-              <FaFacebookF />
-            </a>
 
             <a
-              href="#"
-              className="bg-white/10 p-3 rounded-full hover:bg-yellow-400 hover:text-black duration-300"
-            >
-              <FaInstagram />
-            </a>
-
-            <a
-              href="#"
+              href="https://github.com/sahadathussain12"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
               className="bg-white/10 p-3 rounded-full hover:bg-yellow-400 hover:text-black duration-300"
             >
               <FaGithub />
             </a>
 
             <a
-              href="#"
+              href="https://www.linkedin.com/in/sahadat-hussain12"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
               className="bg-white/10 p-3 rounded-full hover:bg-yellow-400 hover:text-black duration-300"
             >
               <FaLinkedinIn />

@@ -2,9 +2,16 @@ import { betterAuth } from "better-auth";
 import { MongoClient } from "mongodb";
 import { mongodbAdapter } from "better-auth/adapters/mongodb";
 
-const client = new MongoClient(process.env.MONGO_URI);
+const client = new MongoClient(
+  process.env.MONGO_URI || "mongodb://127.0.0.1:27017/suncart",
+  { serverSelectionTimeoutMS: 5000 }
+);
 
-await client.connect();
+try {
+  await client.connect();
+} catch {
+  // Auth needs MONGO_URI set in Vercel; public pages must not crash.
+}
 const db = client.db('suncart');
 
 export const auth = betterAuth({

@@ -3,28 +3,42 @@
 import { UpdateProfileModalPage } from "@/components/UpdateProfileModal";
 import { authClient } from "@/lib/auth-client";
 import Image from "next/image";
-import React from "react";
+import { useRouter } from "next/navigation";
+import React, { useEffect } from "react";
 
 const ProfilePage = () => {
   const { data, isPending } = authClient.useSession();
+  const router = useRouter();
+  const user = data?.user;
 
-  const user = data?.user
-  console.log(user,'data');
-  return  <div className="p-10 flex border max-w-5xl mx-auto flex-col items-center justify-center mt-5 space-y-5 shadow">
+  useEffect(() => {
+    if (!isPending && !user) {
+      router.replace("/signin");
+    }
+  }, [isPending, user, router]);
+
+  if (isPending || !user) {
+    return (
+      <div className="min-h-[50vh] flex items-center justify-center">
+        <p className="text-gray-500">Loading...</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="p-10 flex border max-w-5xl mx-auto flex-col items-center justify-center mt-5 space-y-5 shadow">
       <Image
-        src={user?.image || "/user.png"}
+        src={user?.image || "/suncart.png"}
         alt="User"
         width={300}
         height={200}
-        className="rounded-full "
+        className="rounded-full"
       />
-
       <h2>{user?.name}</h2>
       <p>{user?.email}</p>
-
-      <UpdateProfileModalPage/>
-     
+      <UpdateProfileModalPage />
     </div>
+  );
 };
 
 export default ProfilePage;

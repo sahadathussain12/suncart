@@ -1,18 +1,25 @@
 import { NextResponse } from "next/server";
-import { auth } from "./lib/auth";
 
 export async function proxy(request) {
-  const session = await auth.api.getSession({
-    headers: request.headers,
-  });
-
-  if (!session) {
+  // Only /profile needs login. Products are public, so a database/auth
+  // problem can never take the shop pages down.
+  try {
+    if (!process.env.MONGO_URI) {
+      return NextResponse.redirect(new URL("/signin", request.url));
+    }
+    const { auth } = await import("./lib/auth");
+    const session = await auth.api.getSession({
+      headers: request.headers,
+    });
+    if (!session) {
+      return NextResponse.redirect(new URL("/signin", request.url));
+    }
+  } catch {
     return NextResponse.redirect(new URL("/signin", request.url));
   }
-
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ["/products/:path*","/profile"],
+  matcher: ["/profile"],
 };

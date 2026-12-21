@@ -1,16 +1,12 @@
 import Image from "next/image";
 import { Button } from "@heroui/react";
+import Link from "next/link";
+import { getProduct } from "@/lib/products";
 
 const ProductDetailsPage = async ({ params }) => {
   const { id } = await params;
 
-  const res = await fetch("https://suncart-kuxb.vercel.app/product.json", {
-    cache: "no-store",
-  });
-
-  const data = await res.json();
-
-  const product = data.find((item) => item.id == id);
+  const product = getProduct(id);
 
   if (!product) {
     return (
@@ -74,13 +70,17 @@ const ProductDetailsPage = async ({ params }) => {
           </div>
 
           <div className="flex gap-4 pt-5">
-            <Button color="warning" size="lg">
-              Buy Now
-            </Button>
+            <Link href="/signin">
+              <Button color="warning" size="lg">
+                Buy Now
+              </Button>
+            </Link>
 
-            <Button color="primary" variant="bordered" size="lg">
-              Add to Cart
-            </Button>
+            <Link href="/products">
+              <Button color="primary" variant="bordered" size="lg">
+                More Products
+              </Button>
+            </Link>
           </div>
         </div>
 

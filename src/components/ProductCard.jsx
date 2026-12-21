@@ -2,14 +2,10 @@ import Image from "next/image";
 import { Button } from "@heroui/react";
 import { FaRegStar } from "react-icons/fa";
 import Link from "next/link";
+import { getProducts } from "@/lib/products";
 
-const ProductCard = async () => {
-  const res = await fetch("https://suncart-kuxb.vercel.app/product.json", {
-    cache: "no-store",
-  });
-
-  const data = await res.json();
-  const products = data.slice(0, 3);
+const ProductCard = () => {
+  const products = getProducts().slice(0, 3);
 
   return (
     <div>
@@ -58,7 +54,7 @@ const ProductCard = async () => {
               <p className="text-gray-500 text-sm">
                 {product.description}
               </p>
-            <Link href={`products/${product.id}`}>
+            <Link href={`/products/${product.id}`}>
               <Button color="warning" className="w-full mt-3">
                 View Details
               </Button>

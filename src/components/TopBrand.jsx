@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {FaGlasses,FaTshirt,FaSpa,FaRunning,} from "react-icons/fa";
 
 const brands = [
@@ -56,9 +57,9 @@ const TopBrands = () => {
               {brand.description}
             </p>
 
-            <button className="mt-5 bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600">
+            <Link href="/products" className="inline-block mt-5 bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600">
               Explore
-            </button>
+            </Link>
           </div>
         ))}
       </div>
