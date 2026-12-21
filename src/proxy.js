@@ -3,6 +3,12 @@ import { NextResponse } from "next/server";
 export async function proxy(request) {
   // Only /profile needs login. Products are public, so a database/auth
   // problem can never take the shop pages down.
+  const hasSessionCookie = request.cookies
+    .getAll()
+    .some((cookie) => cookie.name.includes("session_token"));
+  if (!hasSessionCookie) {
+    return NextResponse.redirect(new URL("/signin", request.url));
+  }
   try {
     if (!process.env.MONGO_URI) {
       return NextResponse.redirect(new URL("/signin", request.url));
