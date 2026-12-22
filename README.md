@@ -10,6 +10,8 @@ https://suncart-kuxb.vercel.app/
 
 https://github.com/sahadathussain12/suncart
 
+![SunCart homepage](https://raw.githubusercontent.com/sahadathussain12/Protfulliyo/main/projects/suncart.svg)
+
 ## 🎯 Purpose
 
 SunCart helps users explore and purchase summer essentials like sunglasses, skincare, beach accessories, and more.
@@ -19,7 +21,8 @@ SunCart helps users explore and purchase summer essentials like sunglasses, skin
 - Responsive design
 - User Authentication (BetterAuth)
 - Google Sign In
-- Protected Product Details Page
+- Product listing and product details pages
+- Privacy policy page
 - User Profile & Update Profile
 - Summer Products Showcase
 
@@ -37,3 +40,16 @@ SunCart helps users explore and purchase summer essentials like sunglasses, skin
 - react-icons
 - react-toastify
 - @gravity-ui/icons
+
+## 🚀 Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Create a `.env.local` file with your MongoDB, Better Auth and Google OAuth keys (names only in your own file — never commit real secrets).
+
+---
+
+Built by [Sahadat Hussain](https://github.com/sahadathussain12) — MERN Stack Developer · [Portfolio](https://protfulliyo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sahadat-hussain12)
