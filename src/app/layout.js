@@ -30,9 +30,9 @@ export default function RootLayout({ children }) {
     data-theme='light'
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col overflow-x-hidden">
        <Navber/>
-       <main className="max-w-7xl mx-auto">
+       <main className="w-full max-w-7xl mx-auto px-4 sm:px-6">
            {children}
             <ToastContainer
           position="top-right"

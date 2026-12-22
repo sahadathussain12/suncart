@@ -10,12 +10,12 @@ const ProductCard = () => {
   return (
     <div>
   
-      <h1 className="text-4xl font-bold text-center mb-8 text-purple-500 mt-4">
+      <h1 className="text-3xl sm:text-4xl font-bold text-center mb-8 text-purple-500 mt-4">
         Popular Products
       </h1>
 
       
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {products.map((product) => (
           <div
             key={product.id}
@@ -26,7 +26,7 @@ const ProductCard = () => {
               alt={product.name}
               width={400}
               height={300}
-              className="w-full h-60 object-cover"
+              className="w-full h-52 sm:h-60 object-cover"
             />
 
             <div className="p-4 space-y-2">

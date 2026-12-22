@@ -19,8 +19,8 @@ const ProductDetailsPage = async ({ params }) => {
   }
 
   return (
-    <div className="max-w-6xl mx-auto px-5 py-10">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center bg-white shadow-xl rounded-2xl p-8">
+    <div className="max-w-6xl mx-auto px-0 sm:px-5 py-6 sm:py-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 items-center bg-white shadow-xl rounded-2xl p-4 sm:p-8">
 
         {/* Product Image */}
         <div>
@@ -29,13 +29,13 @@ const ProductDetailsPage = async ({ params }) => {
             alt={product.name}
             width={600}
             height={600}
-            className="w-full h-[450px] object-cover rounded-xl"
+            className="w-full h-64 sm:h-[450px] object-cover rounded-xl"
           />
         </div>
 
         {/* Product Details */}
         <div className="space-y-4">
-          <h1 className="text-4xl font-bold">
+          <h1 className="text-3xl sm:text-4xl font-bold">
             {product.name}
           </h1>
 
@@ -69,7 +69,7 @@ const ProductDetailsPage = async ({ params }) => {
             </p>
           </div>
 
-          <div className="flex gap-4 pt-5">
+          <div className="flex flex-wrap gap-3 sm:gap-4 pt-5">
             <Link href="/signin">
               <Button color="warning" size="lg">
                 Buy Now

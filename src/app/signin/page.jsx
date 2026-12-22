@@ -55,8 +55,8 @@ const SignInPage = () => {
   };
 
   return (
-    <div className="flex items-center justify-center py-10 px-4">
-      <Card className="w-full max-w-md border p-8 shadow-lg">
+    <div className="flex items-center justify-center py-8 sm:py-10 px-0 sm:px-4">
+      <Card className="w-full max-w-md border p-5 sm:p-8 shadow-lg">
         <h1 className="text-center text-3xl font-bold mb-6">
           Sign In
         </h1>

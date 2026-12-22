@@ -1,3 +1,6 @@
 @import "tailwindcss";
-@import "@heroui/styles"; 
+@import "@heroui/styles";
+
+html, body { max-width: 100%; overflow-x: hidden; }
+img { max-width: 100%; } 
 

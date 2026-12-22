@@ -12,7 +12,7 @@ export const metadata = {
 const Footer = () => {
   return (
     <footer className="bg-slate-900 text-gray-300 mt-20">
-      <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
 
         {/* Brand */}
         <div>
@@ -61,7 +61,7 @@ const Footer = () => {
 
           <ul className="space-y-3 text-sm">
             <li>📍 Rangpur, Bangladesh</li>
-            <li>📧 sahadathussain872856@gmail.com</li>
+            <li className="break-all">📧 sahadathussain872856@gmail.com</li>
             <li>📞 +880 1328654064</li>
           </ul>
         </div>
@@ -108,7 +108,7 @@ const Footer = () => {
 
       {/* Bottom Footer */}
       <div className="border-t border-slate-700">
-        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center text-sm">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex text-center sm:text-left flex-col md:flex-row justify-between items-center text-sm">
 
           <p>
             © 2026 <span className="text-yellow-400">SunCart</span>. All Rights Reserved.

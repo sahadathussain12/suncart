@@ -33,8 +33,8 @@ const Navbar = () => {
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
-          <Image src={logo} alt="SunCart" width={45} height={45} />
-          <h2 className="text-2xl font-bold text-amber-500">
+          <Image src={logo} alt="SunCart" width={38} height={38} />
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-500">
             <em>SunCart</em>
           </h2>
         </Link>

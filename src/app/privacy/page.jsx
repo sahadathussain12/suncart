@@ -5,8 +5,8 @@ export const metadata = {
 
 const PrivacyPage = () => {
   return (
-    <div className="max-w-3xl mx-auto px-5 py-10 space-y-4">
-      <h1 className="text-4xl font-bold">Privacy Policy</h1>
+    <div className="max-w-3xl mx-auto px-0 sm:px-5 py-8 sm:py-10 space-y-4">
+      <h1 className="text-3xl sm:text-4xl font-bold">Privacy Policy</h1>
       <p>
         SunCart is a demo summer-essentials store built by Sahadat Hussain.
         We only use the account information you provide (name and email) to

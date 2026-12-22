@@ -30,8 +30,8 @@ const brands = [
 
 const TopBrands = () => {
   return (
-    <section className="max-w-7xl mx-auto py-16 px-4">
-      <h2 className="text-4xl font-bold text-center">
+    <section className="max-w-7xl mx-auto py-10 sm:py-16 px-0 sm:px-4">
+      <h2 className="text-3xl sm:text-4xl font-bold text-center">
          Top Brands
       </h2>
 
@@ -39,7 +39,7 @@ const TopBrands = () => {
         Discover the most popular summer brands.
       </p>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {brands.map((brand) => (
           <div
             key={brand.id}
